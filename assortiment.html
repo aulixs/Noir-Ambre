@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a0908">
+  <meta name="description" content="Consultez les whiskies, gins et spiritueux d’Au Grain d’Orge à Neuchâtel. Recherchez et filtrez l’assortiment par type et provenance.">
+  <title>Assortiment — Au Grain d’Orge, Neuchâtel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="catalog-body">
+  <div class="announcement"><span>NEUCHÂTEL</span><i></i> Une boutique indépendante dédiée aux belles bouteilles</div>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Au Grain d’Orge, accueil"><img class="brand-logo" src="https://bin.staticlocal.ch/localplace-logo/a7/a703c6fe7d26f3895a3456107cc5dfb78a47eb4e/logoAGO2.jpg" alt="Au Grain d’Orge"></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Ouvrir le menu"><span></span><span></span></button>
+    <nav class="main-nav" id="main-nav" aria-label="Navigation principale">
+      <a href="index.html">Accueil</a><a class="active" href="assortiment.html">Assortiment</a><a href="index.html#boutique">La boutique</a><a class="nav-cta" href="tel:+41327253252">Nous appeler <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main class="catalog-main">
+    <section class="catalog-hero" id="whisky">
+      <div class="catalog-hero-inner">
+        <div class="catalog-title"><p class="catalog-kicker"><span>ASSORTIMENT</span><i></i> WHISKIES · GINS · SPIRITUEUX</p><h1>L’assortiment<span>.</span></h1><p class="catalog-lead">253 références : whiskies, gins, spiritueux divers, crèmes & liqueurs. Filtrez par type, provenance ou sélection.</p></div>
+        <blockquote><span>“</span><p>Everything in moderation,<br>including moderation.</p><cite>OSCAR WILDE</cite></blockquote>
+      </div>
+      <div class="catalog-ribbon"><span>253 RÉFÉRENCES</span><span>44 PERLES D’ORGES</span><span>PRIX EN CHF</span><span>DISPONIBILITÉ À CONFIRMER EN BOUTIQUE</span></div>
+    </section>
+
+    <section class="catalog-controls" aria-label="Rechercher et filtrer l’assortiment">
+      <label class="search-box"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg><input id="product-search" type="search" placeholder="Rechercher une bouteille…" autocomplete="off"><button id="clear-search" type="button" aria-label="Effacer la recherche">×</button></label>
+      <div class="filter-group"><p class="filter-label">TYPE D’ALCOOL</p><div class="filter-tabs" id="type-tabs" role="group" aria-label="Filtrer par type d’alcool"></div><p class="filter-hint">La disponibilité de certaines références est indiquée dans la liste ; appelez la boutique pour confirmer.</p></div>
+      <div class="filter-group"><p class="filter-label">PROVENANCE</p><div class="filter-tabs" id="origin-tabs" role="group" aria-label="Filtrer par provenance">
+        <button class="filter-tab is-selected" type="button" data-filter="ALL" aria-pressed="true">Tout</button>
+        <button class="filter-tab" type="button" data-filter="NEUCHATEL" aria-pressed="false">Neuchâtel</button>
+        <button class="filter-tab" type="button" data-filter="SUISSE" aria-pressed="false">Suisse</button>
+        <button class="filter-tab" type="button" data-filter="ECOSSE" aria-pressed="false">Écosse</button>
+        <button class="filter-tab" type="button" data-filter="IRLANDE" aria-pressed="false">Irlande</button>
+        <button class="filter-tab" type="button" data-filter="JAPON" aria-pressed="false">Japon</button>
+        <button class="filter-tab" type="button" data-filter="USA/CANADA" aria-pressed="false">USA · Canada</button>
+        <button class="filter-tab" type="button" data-filter="AUTRE" aria-pressed="false">Autres pays</button>
+        <button class="filter-tab" type="button" data-filter="NON_PRECISEE" aria-pressed="false">Non précisée</button>
+      </div></div>
+      <div class="filter-group"><p class="filter-label">SÉLECTION</p><div class="filter-tabs" id="collection-tabs" role="group" aria-label="Filtrer par sélection"><button class="filter-tab is-selected" type="button" data-collection="ALL" aria-pressed="true">Toute la carte</button><button class="filter-tab" type="button" data-collection="PERLES D’ORGES" aria-pressed="false">Perles d’Orges</button></div></div>
+      <p class="result-count" id="result-count" aria-live="polite">Chargement de l’assortiment…</p>
+    </section>
+
+    <div class="catalog-list" id="catalog-list" aria-live="polite"></div>
+    <section class="catalog-note"><p>Les prix s’entendent TVA comprise. Sous réserve de disponibilité et de modification des prix.</p><p>La carte reprend les informations fournies par la boutique. Certaines données, notamment les taux indiqués « x % », restent à confirmer.</p></section>
+
+    <section class="other-assortment" id="bieres">
+      <div><p class="catalog-kicker"><span>À DÉCOUVRIR AUSSI</span></p><h2>Et bien d’autres<br>belles bouteilles.</h2></div>
+      <p>Bières suisses, belges et du monde, absinthe, rhum, cidre et autres spiritueux. Pour connaître la sélection et les disponibilités, passez en boutique ou appelez-nous.</p>
+      <div class="other-tags" id="spiritueux"><span>BIÈRES</span><span>ABSINTHE</span><span>RHUM</span><span>SPIRITUEUX</span><span>SIROPS</span></div>
+    </section>
+    <section class="catalog-contact"><span>UNE QUESTION SUR UNE RÉFÉRENCE ?</span><a href="tel:+41327253252">+41 32 725 32 52</a><a href="mailto:info@augraindorgeneuchatel.ch">info@augraindorgeneuchatel.ch</a><a class="contact-map" href="https://maps.google.com/?q=Rue+des+Moulins+11,+2000+Neuch%C3%A2tel" target="_blank" rel="noreferrer">Rue des Moulins 11, Neuchâtel ↗</a></section>
+  </main>
+  <footer class="site-footer"><a class="footer-brand" href="index.html">AU GRAIN D’ORGE <span>· NEUCHÂTEL</span></a><span>Les bonnes bouteilles se découvrent ensemble.</span><span class="age-note">À savourer avec modération.</span></footer>
+  <script src="assortiment-data.js"></script>
+  <script src="assortiment.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
