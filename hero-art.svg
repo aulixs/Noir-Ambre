@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 900" fill="none">
+  <defs>
+    <linearGradient id="field" x1="900" y1="0" x2="900" y2="900" gradientUnits="userSpaceOnUse"><stop stop-color="#22150f"/><stop offset=".48" stop-color="#5d321a"/><stop offset="1" stop-color="#120d0a"/></linearGradient>
+    <linearGradient id="glass" x1="1180" y1="150" x2="1510" y2="760" gradientUnits="userSpaceOnUse"><stop stop-color="#d28a43" stop-opacity=".28"/><stop offset=".5" stop-color="#9f4e22" stop-opacity=".58"/><stop offset="1" stop-color="#24130d" stop-opacity=".86"/></linearGradient>
+    <linearGradient id="liquid" x1="1300" y1="460" x2="1400" y2="710" gradientUnits="userSpaceOnUse"><stop stop-color="#e8a24e" stop-opacity=".85"/><stop offset="1" stop-color="#9a481b" stop-opacity=".76"/></linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(520 0 0 500 1290 410)" gradientUnits="userSpaceOnUse"><stop stop-color="#d38740" stop-opacity=".3"/><stop offset="1" stop-color="#d38740" stop-opacity="0"/></radialGradient>
+  </defs>
+  <path fill="url(#field)" d="M0 0h1800v900H0z"/>
+  <path fill="url(#glow)" d="M700 0h1100v900H700z"/>
+  <path d="M0 723c339-83 602-65 883 20 300 91 573 93 917-12v169H0V723Z" fill="#0c0907" fill-opacity=".68"/>
+  <path d="M1127 182h285v82l72 73v362c0 35-29 64-64 64h-301c-35 0-64-29-64-64V337l72-73v-82Z" fill="url(#glass)" stroke="#e0a15d" stroke-opacity=".48" stroke-width="3"/>
+  <path d="M1192 182v-63h155v63m-155 0h155m-129 18v45h103v-45" stroke="#e0a15d" stroke-opacity=".6" stroke-width="4"/>
+  <path d="M1062 500h422v199c0 35-29 64-64 64h-294c-35 0-64-29-64-64V500Z" fill="url(#liquid)" fill-opacity=".76"/>
+  <path d="M1062 500c87-23 282-23 422 0" stroke="#f4c27b" stroke-opacity=".64" stroke-width="4"/>
+  <path d="M1142 326v323" stroke="#ffe0ae" stroke-opacity=".18" stroke-width="14"/>
+  <path d="M1283 389h92v143h-92z" fill="#17100c" fill-opacity=".42" stroke="#f0c18a" stroke-opacity=".65" stroke-width="2"/>
+  <path d="M1299 420h60m-60 14h60m-60 72h60" stroke="#f0c18a" stroke-opacity=".66" stroke-width="2"/>
+  <path d="M1518 530h119l28 130h-175l28-130Z" fill="#9b5128" fill-opacity=".28" stroke="#e2a56a" stroke-opacity=".55" stroke-width="3"/>
+  <path d="M1503 565c40-15 78 15 152 0l10 95h-175l13-95Z" fill="#c17634" fill-opacity=".58"/>
+  <path d="M1495 660h184" stroke="#e2a56a" stroke-opacity=".55" stroke-width="3"/>
+  <circle cx="1000" cy="260" r="3" fill="#d59858" fill-opacity=".6"/><circle cx="1577" cy="291" r="4" fill="#d59858" fill-opacity=".5"/><circle cx="1073" cy="788" r="3" fill="#d59858" fill-opacity=".65"/>
+</svg>
