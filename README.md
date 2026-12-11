@@ -1,4 +1,4 @@
-# Noir - Ambre — portfolio concept
+# Noir - Ambre (portfolio concept)
 
 An independent, fictional website concept created as a portfolio demonstration. It is not connected to a real shop or drinks business.
 
